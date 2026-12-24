@@ -1,11 +1,13 @@
 # Folder / Unfolder
 
+![Folder / Unfolder banner](screenshots/banner.png)
+
 Two commands for the Windows 11 right-click menu in File Explorer and on the
 desktop. You don't need to click "Show more options".
 
-## Screenshots
+## Demo
 
-<!-- ![Right-click menu](screenshots/menu.png) -->
+![Creating a folder from a selection and unpacking it](screenshots/demo.gif)
 
 ## Install
 The mod is [waiting for review](https://github.com/ramensoftware/windhawk-mods/pull/8947) in the Windhawk catalog. Until then, choose **Create a new mod** in Windhawk, paste in [folder-unfolder.wh.cpp](folder-unfolder.wh.cpp) and compile.
